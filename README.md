@@ -10,7 +10,7 @@ I'm an Android Developer building modern, scalable apps using **Jetpack Compose*
 
 ## 🚀 Featured Projects
 
-### [Pro Scanner](https://github.com/jemish-169/Pro-Scanner) | [Play Store](https://play.google.com/store/apps/details?id=com.elite.scanner)
+### [PDF Scanner](https://github.com/jemish-169/PDF-Scanner) | [Play Store](https://play.google.com/store/apps/details?id=com.elite.scanner)
 ML Kit-powered document scanner with smart crop, file management, and clean Compose-based UX.
 
 ### [Bhagavad Gita App](https://github.com/jemish-169/Bhagavad-Gita) | [Play Store](https://play.google.com/store/apps/details?id=com.practice.gita)
