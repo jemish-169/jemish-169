@@ -2,7 +2,9 @@
 
 **Software Engineer · Android apps, SDKs, and Kotlin Multiplatform**
 
-I like the work between a feature demo and a feature people can rely on. I’ve spent time on details like keeping video playing as a feed opens fullscreen and making market prices available when a connection drops. I work across the app and SDK layers, and I build independent projects to take those ideas all the way to release.
+- I build Android apps and SDKs with Kotlin and Jetpack Compose.
+- I like getting the little things right, from smooth video handoffs to apps that work offline.
+- I use Kotlin Multiplatform to build and ship apps for Android and iOS.
 
 [Portfolio](https://jemish-khunt.netlify.app/) · [Résumé](https://jemish-resume.netlify.app/) · [Google Play](https://play.google.com/store/apps/dev?id=7687986750641760892) · [LinkedIn](https://www.linkedin.com/in/jemish-khunt/) · [X](https://x.com/jemish_app)
 
