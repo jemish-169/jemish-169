@@ -14,11 +14,3 @@ I like the work between a feature demo and a feature people can rely on. I’ve 
 | [Elite.Paper](https://github.com/jemish-169/Elite.paper) | An exam builder that takes teachers from a reusable blueprint and question bank to print-ready papers, shuffled variants, and answer keys. | [Live&nbsp;demo](https://elite-paper.vercel.app/) |
 | [PDF&nbsp;Scanner](https://github.com/jemish-169/PDF-Scanner) | A document workflow from automatic edge detection and cropping to organized PDF files and an in-app viewer. | [Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.elite.scanner) |
 | [Agri&nbsp;Price](https://github.com/jemish-169/Agri-Price) | A market-price app for comparing crops and yards across Gujarat. A Python pipeline collects public prices, and the app keeps recent data available offline. | [Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.elite.agriprice) |
-
-## Engineering Focus
-
-- **Video SDKs** – Player reuse, preloading, and rendering handoffs with Media3 and ExoPlayer.
-- **Offline-first workflows** – Local data and background sync with Room, Kotlin Flow, and WorkManager.
-- **Shared mobile interfaces** – Kotlin and Compose Multiplatform for UI and app logic that can be shared across Android and iOS.
-
-I also work with Hilt, DataStore, Ktor, Retrofit, Firebase, Supabase, and Python.
