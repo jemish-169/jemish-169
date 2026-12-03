@@ -1,34 +1,26 @@
-# 👋 Hey there, I’m Jemish!
-
-I'm an Android Developer building modern, scalable apps using **Jetpack Compose**, **Kotlin**, and **Clean Architecture**.
-
-- Currently building with **Jetpack Compose**, **Compose Multiplatform**, and **Kotlin**
-- Exploring **offline-first architecture**, **performance tuning**, and **modular app design**
-- Published apps with real users on [Play Store](https://play.google.com/store/apps/dev?id=7687986750641760892)
-
----
-
-## 🚀 Featured Projects
-
-### [PDF Scanner](https://github.com/jemish-169/PDF-Scanner) | [Play Store](https://play.google.com/store/apps/details?id=com.elite.scanner)
-ML Kit-powered document scanner with smart crop, file management, and clean Compose-based UX.
-
-### [Bhagavad Gita App](https://github.com/jemish-169/Bhagavad-Gita) | [Play Store](https://play.google.com/store/apps/details?id=com.practice.gita)
-Spiritual app with audio playback, translators, bookmarking, and modern Compose UI.
-
-### [Agri Price](https://github.com/jemish-169/Agri-Price) | [Play Store](https://play.google.com/store/apps/details?id=com.elite.agriprice)
-Agri-price: Daily crop price tracker for all Gujarat's all markets with offline-first Architecture.
+<div align="center">
+  <h1>Jemish Khunt</h1>
+  <p>Software Engineer · Android apps, SDKs, and Kotlin Multiplatform</p>
+  <p>
+    <a href="https://jemish-khunt.netlify.app/">Portfolio</a> ·
+    <a href="https://jemish-resume.netlify.app/">Résumé</a> ·
+    <a href="https://play.google.com/store/apps/dev?id=7687986750641760892">Google Play</a> ·
+    <a href="https://www.linkedin.com/in/jemish-khunt/">LinkedIn</a> ·
+    <a href="https://x.com/jemish_app">X</a>
+  </p>
+</div>
 
 ---
 
-## 🧩 Tech I Use
+- I build Android apps and SDKs, and use Kotlin Multiplatform to share code across Android and iOS.
+- I care about how software feels to use and how easy it is to improve later.
+- I publish my own apps to see ideas through from the first prototype to release.
 
-`Jetpack Compose` · `Kotlin` · `KMP` · `Room` · `Hilt` · `Ktor` · `Retrofit` · `DataStore` · `Firebase` · `Supabase` · `WorkManager` · `Python`
+## Featured Projects
 
----
-
-## Let’s Connect
-
-- 🌐 [jemish.app](https://jemish.app)
-- [linkedin.com/jemish-khunt](https://www.linkedin.com/in/jemish-khunt/)
-- [x.com/jemish_app](https://x.com/jemish_app)
+| Project&nbsp;name | What I built | Try&nbsp;it |
+| --- | --- | --- |
+| [Polishly](https://github.com/jemish-169/Polishly) | Try nail polish shades on a photo of your own hand, with photo processing on the device. | [Google&nbsp;Play](https://play.google.com/store/apps/details?id=ai.nailart.app) |
+| [Elite.Paper](https://github.com/jemish-169/Elite.paper) | Turn a reusable exam template and question bank into print-ready papers, shuffled variants, and answer keys. | [Live&nbsp;demo](https://elite-paper.vercel.app/) |
+| [PDF&nbsp;Scanner](https://github.com/jemish-169/PDF-Scanner) | Scan paper documents with automatic edge detection, then organize and read the PDFs in the app. | [Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.elite.scanner) |
+| [Agri&nbsp;Price](https://github.com/jemish-169/Agri-Price) | Compare crop prices across Gujarat’s market yards and check the last saved prices offline. | [Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.elite.agriprice) |
